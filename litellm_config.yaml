@@ -1,0 +1,13 @@
+model_list:
+  - model_name: "claude-3-5-sonnet[1m]"
+    litellm_params:
+      model: nvidia_nim/nvidia/google/gemma-4-31b-it
+      api_key: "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"
+      api_base: "https://integrate.api.nvidia.com/v1"
+      drop_params: true
+  - model_name: "claude-3-5-sonnet"
+    litellm_params:
+      model: nvidia_nim/nvidia/google/gemma-4-31b-it
+      api_key: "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"
+      api_base: "https://integrate.api.nvidia.com/v1"
+      drop_params: true
