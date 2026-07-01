@@ -1,0 +1,5 @@
+{
+  "name": "Remix: ISI Simulator 2",
+  "description": "Interactive Intersymbol Interference (ISI) simulator for digital communication channels, featuring eye diagrams, BER analysis, and configurable multipath effects.",
+  "requestFramePermissions": []
+}
